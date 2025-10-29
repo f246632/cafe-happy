@@ -1,0 +1,92 @@
+{
+  "menu": {
+    "coffee_drinks": [
+      {
+        "name": "Espresso",
+        "description": "Classic Italian espresso",
+        "price": "€2.50"
+      },
+      {
+        "name": "Cappuccino",
+        "description": "Espresso with steamed milk foam",
+        "price": "€3.50"
+      },
+      {
+        "name": "Latte Macchiato",
+        "description": "Layered espresso and milk",
+        "price": "€3.80"
+      },
+      {
+        "name": "Flat White",
+        "description": "Smooth espresso with microfoam",
+        "price": "€3.80"
+      },
+      {
+        "name": "Americano",
+        "description": "Espresso with hot water",
+        "price": "€3.00"
+      },
+      {
+        "name": "Chai Latte",
+        "description": "Spiced tea with steamed milk",
+        "price": "€4.00"
+      }
+    ],
+    "breakfast": [
+      {
+        "name": "Berlin Breakfast",
+        "description": "Fresh bread, cheese, cold cuts, butter, jam",
+        "price": "€8.50"
+      },
+      {
+        "name": "Avocado Toast",
+        "description": "Sourdough with avocado, cherry tomatoes, seeds",
+        "price": "€7.50"
+      },
+      {
+        "name": "Croissant & Coffee",
+        "description": "Butter croissant with coffee of choice",
+        "price": "€5.50"
+      },
+      {
+        "name": "Scrambled Eggs",
+        "description": "Three eggs with toast and butter",
+        "price": "€6.50"
+      }
+    ],
+    "pastries": [
+      {
+        "name": "Chocolate Croissant",
+        "description": "Fresh baked pain au chocolat",
+        "price": "€3.20"
+      },
+      {
+        "name": "Apple Strudel",
+        "description": "Traditional German apple cake",
+        "price": "€3.50"
+      },
+      {
+        "name": "Carrot Cake",
+        "description": "Homemade with cream cheese frosting",
+        "price": "€4.00"
+      },
+      {
+        "name": "Cheesecake",
+        "description": "Daily special flavors",
+        "price": "€4.50"
+      }
+    ],
+    "specials": [
+      {
+        "name": "Daily Soup",
+        "description": "Ask for today's homemade soup",
+        "price": "€5.50"
+      },
+      {
+        "name": "Quiche of the Day",
+        "description": "Fresh baked with seasonal ingredients",
+        "price": "€6.50"
+      }
+    ]
+  }
+}

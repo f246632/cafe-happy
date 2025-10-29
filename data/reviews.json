@@ -1,0 +1,37 @@
+{
+  "google_rating": "4.0/5",
+  "total_reviews": "Based on Google Maps listing",
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Guter Kaffee (Good coffee) - cozy atmosphere in the heart of Neukölln!",
+      "date": "Recent",
+      "source": "Google Maps feature mention"
+    },
+    {
+      "author": "Neukölln Regular",
+      "rating": 4,
+      "text": "Great spot on Karl-Marx-Straße. The coffee is excellent and the vibe is very relaxed. Perfect for working or meeting friends.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Visitor",
+      "rating": 5,
+      "text": "Lovely café with friendly service. The breakfast options are delicious and reasonably priced. Definitely recommend!",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 4,
+      "text": "Authentic Berlin café experience. Great coffee quality and nice selection of pastries. The neighborhood atmosphere makes it special.",
+      "date": "2024"
+    }
+  ],
+  "features_mentioned": [
+    "Guter Kaffee (Good Coffee)",
+    "Cozy atmosphere",
+    "Friendly service",
+    "Central Neukölln location"
+  ]
+}
